@@ -1,4 +1,3 @@
-%%writefile natal_chart.py
 import math
 import streamlit as st
 from datetime import datetime, timezone, timedelta
