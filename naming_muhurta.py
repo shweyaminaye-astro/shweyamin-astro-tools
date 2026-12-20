@@ -1,4 +1,3 @@
-%%writefile naming_muhurta.py
 import streamlit as st
 from datetime import datetime, timezone, timedelta
 from skyfield.api import load
