@@ -1,4 +1,3 @@
-%%writefile horary_lost.py
 import math
 import streamlit as st
 from datetime import datetime, timezone, timedelta
