@@ -1,4 +1,6 @@
 import streamlit as st
+st.title("🔮 Shweyamin Astro Tools")
+st.write("ကိုယ်ပိုင် အမည်ပေး၊ အခါပေးနှင့် ဟောစာတမ်း စနစ်")
 from natal_chart import show_natal_chart
 from horary_lost import show_horary
 from naming_muhurta import show_naming, show_muhurta
